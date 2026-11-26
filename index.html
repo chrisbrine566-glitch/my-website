@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
+    <title>AlmightyDomian</title>
 
      <style>
           .about-box {
@@ -27,7 +27,28 @@
     border-radius: 20px;
     border: 2px solid black;
     margin: 20px;
-    box-shadow: 0 4px 12px gray;  
+    box-shadow: 0 4px 12px gray;
+    flex: 1;
+    transition: 0.2s;  
+}
+
+.learn-box ul {
+    padding-left: 25px;
+}
+
+.learn-box li {
+    margin-bottom: 12px;
+    font-size: 18px;
+    padding-left: 5px;
+    transition: 0.2s;
+}
+
+.learn-box li::marker {
+    color: darkblue;
+}
+
+.learn-box li:hover {
+    transform: translateX(5px);
 }
 
 .learn-box:hover {
@@ -67,6 +88,67 @@
     box-shadow: 0 8px 20px gray;
 }
 
+.hero {
+    background-color: white;
+    padding:50px 40px;
+    margin: 20px;
+    border-radius: 20px;
+    border: 2px solid black;
+    text-align: center;
+    box-shadow: 0 4px 12px gray;
+    transition: 0.3s;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: darkblue;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.hero a {
+    display: inline-block;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+    animation: fadeIn 0.8s ease;
+}
+
+.hero a:hover {
+    background-color: darkblue;
+    transform: translateY(-3px);
+}
+
+.hero:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px gray;
+}
+
+.hero {
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 .goal-box h2 {
     text-align: center;
 }
@@ -93,6 +175,33 @@
     margin-bottom: 15px;
 }
 
+.favorite-box h3 {
+    color: darkblue;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.contact-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid black;
+    margin: 20px;
+    box-shadow: 0 4px 12px gray;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.contact-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px gray;
+}
+
+.contact-box h2 {
+    color: darkblue;
+    margin-bottom: 15px;
+}
+
 .about-box h2,
 .learn-box h2,
 .goal-box h2,
@@ -109,6 +218,7 @@ nav {
     margin-top: 10px;
     position: sticky;
     top: 0;
+    z-index: 1000;
     box-shadow: 0 4px 10px gray;
 }
 
@@ -176,32 +286,41 @@ nav a:hover {
 <body>
 
  <nav>
-    <a href="#">Home</a>
-    <a href="#">About</a>
-    <a href="#">Services</a>
-    <a href="#">Contact</a>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
 </nav>
 
-    <h1>Chris's website!</h1>
+<section id="home" class="hero">
+    <h2>Build Your Online Presence</h2>
+    <p>Domain of Almighty creates simple and useful websites for people and small businesses.</p>
+    <a href="#services">Explore Our Services</a>
+</section>
+
+    <h1>Almighty Domain</h1>
 
     <p>I am learning how to create website.</p>
 
- <div class="about-box">
+ <div class="about-box" id="about">
 
-    <h2>About me.<h2>
+    <h2>What we do.<h2>
 
-    <p id="message">My name is Chris. I am learning how to build websites.</p>
- 
-<p>This is my first website, and I am going to keep improving it.</p>
+    <p>Domain of Almighty creates simple and useful websites for people and small businesses.</p>
+    <p>We are building websites that help businesses get online and show their services to customers.</p>
 
 <div> 
 
- <div class="learn-box">
-    <h2>What I'm Learning</h2>
+ <div class="learn-box" id="services">
+    <h2>Our Services</h2>
+    <ul>
+    <li>Business website creation</li>
+    <li>Personal website creation</li>
+    <li>Simple website design</li>
+    <li>Website updates and improvements</li>
+  </ul>
+</div>
 
-    <p>I am learning HTML and CSS.</p>
-
-    <p>My goal is to learn how to build useful websites.</p>
 </div>
 
   <div class="container">
@@ -211,19 +330,34 @@ nav a:hover {
     <h3>Things I Want to Learn</h3>
 
 <div class="goal-box">
-    <h2>My Goals</h2>
+    <h2>Why Choose Us?</h2>
+    <p>We focus on simple websites that are easy to use and understand.</p>
+    <p>Our goal is to help people and small businesses build an online presence.</p>
+</div>
 
-    <p>I want to become good at creating websites.</p>
-
-    <p>I want to learn how to build websites for real businesses.</p>
 </div>
 
 <div class="favorite-box">
-    <h2>My Favorite Things</h2>
+    <h2>Our Work</h2>
+    <h3>Sample Business Website</h3>
+<p>A simple website concept designed for a small business to introduce its services and help customers find information online.</p>
+</div>
 
-    <p>My favorite thing about learning websites is seeing my ideas appear in Chrome.</p>
+<div class="contact-box" id="contact">
+    <h2>Contact Us</h2>
+    <p>Interested in having a website for your business or personal project?</p>
+    <p>You can contact Almighty Domain to discuss your website needs.</p>
+   <p>
+    Email us:
+    <a href="mailto:your-email@example.com">your-email@example.com</a>
+   </p>
 
-    <p>I am excited to keep learning and eventually build something useful.</p>
+<p>
+    Phone: <a href="tel:+251XXXXXXXXX">+251 XX XXX XXXX</a>
+</p>
+
+</div>
+
 </div>
 
 </div>
@@ -233,6 +367,7 @@ nav a:hover {
     <li>Programming</li>
     <li>How to build a business</li>
     <li>How to make money online</li>
+    <li>SOS</li>
 </ul>
 
     <a href="https://www.google.com">Visit Google</a>
