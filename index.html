@@ -1,386 +1,452 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>AlmightyDomian</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain of Almighty | Building Digital Excellence</title>
 
-     <style>
-          .about-box {
-    background-color: white;
-    padding: 25px;
-    border-radius: 20px;
-    border: 2px solid black;
-    margin: 20px;
-    box-shadow: 0 4px 12px gray;
-    flex: 1;
-    transition: 0.2s;
-}
+    <style>
+        :root {
+            --black: #101010;
+            --gold: #D4AF37;
+            --white: #FFFFFF;
+            --charcoal: #242424;
+        }
 
-   .about-box:hover {
-    transform: translateY(-5px)scale(1.02);
-    box-shadow: 0 8px 20px gray;
-}
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
 
-  <div>
-     .learn-box {
-    background-color: white;
-    padding: 25px;
-    border-radius: 20px;
-    border: 2px solid black;
-    margin: 20px;
-    box-shadow: 0 4px 12px gray;
-    flex: 1;
-    transition: 0.2s;  
-}
+        body {
+            margin: 0;
+            background: var(--black);
+            color: var(--white);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
 
-.learn-box ul {
-    padding-left: 25px;
-}
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #080808;
+            border-bottom: 1px solid var(--gold);
+        }
 
-.learn-box li {
-    margin-bottom: 12px;
-    font-size: 18px;
-    padding-left: 5px;
-    transition: 0.2s;
-}
+        nav {
+            max-width: 1200px;
+            margin: auto;
+            padding: 18px 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
 
-.learn-box li::marker {
-    color: darkblue;
-}
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
 
-.learn-box li:hover {
-    transform: translateX(5px);
-}
-
-.learn-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px gray;
-}
-
-   .goal-box {
-    background-color: white;
-    padding: 25px;
-    border-radius: 20px;
-    border: 2px solid black;
-    margin: 20px;
-    box-shadow: 0 4px 12px gray;
-    flex: 1;
-    transition: 0.2s;
-}
-
-.goal-box:hover {
-    transform: translateY(-5px)scale(1.02);
-    box-shadow: 0 8px 20px gray;
-}
-
-  .favorite-box {
-    background-color: white;
-    padding: 25px;
-    border-radius: 20px;
-    border: 2px solid black;
-    margin: 20px;
-    box-shadow: 0 4px 12px gray;
-    flex: 1;
-    transition: 0.2s;
-}
-
-.favorite-box:hover {
-    transform: translateY(-5px)scale(1.02);
-    box-shadow: 0 8px 20px gray;
-}
-
-.hero {
-    background-color: white;
-    padding:50px 40px;
-    margin: 20px;
-    border-radius: 20px;
-    border: 2px solid black;
-    text-align: center;
-    box-shadow: 0 4px 12px gray;
-    transition: 0.3s;
-}
-
-.hero h2 {
-    font-size: 40px;
-    color: darkblue;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    font-size: 20px;
-    color: #333;
-    margin-bottom: 25px;
-}
-
-.hero a {
-    display: inline-block;
-    background-color: black;
-    color: white;
-    text-decoration: none;
-    padding: 12px 20px;
-    border-radius: 8px;
-    font-weight: bold;
-    transition: 0.3s;
-    animation: fadeIn 0.8s ease;
-}
-
-.hero a:hover {
-    background-color: darkblue;
-    transform: translateY(-3px);
-}
-
-.hero:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 20px gray;
-}
-
-.hero {
-    animation: fadeIn 0.8s ease;
-}
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.goal-box h2 {
-    text-align: center;
-}
-
-.about-box h2,
-.learn-box h2,
-.favorite-box h2 {
-    text-align: center;
-} 
-
-.about-box h2 {
-    margin-bottom: 15px;
-}
-
-.learn-box h2 {
-    margin-bottom: 15px;
-}
-
-.goal-box h2 {
-    margin-bottom: 15px;
-}
-
-.favorite-box h2 {
-    margin-bottom: 15px;
-}
-
-.favorite-box h3 {
-    color: darkblue;
-    font-size: 24px;
-    margin-bottom: 10px;
-}
-
-.contact-box {
-    background-color: white;
-    padding: 25px;
-    border-radius: 20px;
-    border: 2px solid black;
-    margin: 20px;
-    box-shadow: 0 4px 12px gray;
-    text-align: center;
-    transition: 0.3s;
-}
-
-.contact-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px gray;
-}
-
-.contact-box h2 {
-    color: darkblue;
-    margin-bottom: 15px;
-}
-
-.about-box h2,
-.learn-box h2,
-.goal-box h2,
-.favorite-box h2 {
-    color: darkblue;
-}
-
-nav {
-    background-color: black;
-    padding: 18px;
-    text-align: center;
-    border-radius: 10px;
-    margin-bottom: 30px;
-    margin-top: 10px;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 4px 10px gray;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 20px;
-    transition: 0.3s;
-    padding: 10px 14px;
-    border-radius: 5px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: yellow;
-    background-color: grey;
-}
-.container {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-</div>
-        h1 {
-            color: #222;
+        .brand-mark {
+            color: var(--gold);
+            font-family: Georgia, serif;
+            font-size: 42px;
             font-weight: bold;
+            border-right: 2px solid var(--gold);
+            padding-right: 14px;
+        }
+
+        .brand-name {
+            color: var(--gold);
+            font-family: Georgia, serif;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .brand-tagline {
+            color: #ccc;
+            font-size: 10px;
+            letter-spacing: 3px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        .nav-button {
+            border: 1px solid var(--gold);
+            padding: 9px 18px;
+            border-radius: 30px;
+            color: var(--gold);
+        }
+
+        .hero {
+            min-height: 570px;
+            padding: 90px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            background:
+                radial-gradient(ellipse at 80% 50%, #46330d 0%, transparent 42%),
+                linear-gradient(120deg, #080808, #17130a);
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(42px, 7vw, 82px);
+            line-height: 1.05;
+            margin: 0 0 20px;
+        }
+
+        .gold-text {
+            color: var(--gold);
+        }
+
+        .hero-label {
+            color: var(--gold);
+            letter-spacing: 5px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            color: #ddd;
+            font-size: 19px;
+            margin: 25px 0;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 25px;
+            margin: 8px 8px 8px 0;
+            border: 1px solid var(--gold);
+            border-radius: 30px;
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button.primary {
+            background: var(--gold);
+            color: #111;
+        }
+
+        .button:hover {
+            background: white;
+            color: black;
+            transform: translateY(-3px);
+        }
+
+        .hero-logo {
+            min-width: 250px;
             text-align: center;
-            padding: 20px;
-            background-color: white;
-            border: 3px solid black;
+            padding: 45px 25px;
+            border: 1px solid var(--gold);
+            border-radius: 18px;
+            box-shadow: 0 0 35px #d4af3733;
+            background: #080808;
+        }
+
+        .hero-logo strong {
+            display: block;
+            color: var(--gold);
+            font-family: Georgia, serif;
+            font-size: 90px;
+        }
+
+        .hero-logo span {
+            color: #ddd;
+            letter-spacing: 3px;
+            font-size: 12px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border-top: 1px solid var(--gold);
+            border-bottom: 1px solid var(--gold);
+            padding: 25px 5%;
+            text-align: center;
+            gap: 15px;
+        }
+
+        .features div {
+            color: var(--gold);
+            font-weight: bold;
+        }
+
+        .section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 75px 25px;
+        }
+
+        .section h2 {
+            color: var(--gold);
+            font-family: Georgia, serif;
+            font-size: 36px;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .section-intro {
+            color: #ccc;
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: var(--charcoal);
+            border: 1px solid #66521f;
             border-radius: 15px;
-            margin: 30px;
-            padding: 20px;
-            box-shadow: 0 4px 10px gray;
-       }  
+            padding: 28px;
+            transition: 0.3s;
+        }
 
-  p {
-        color: #333;
-        font-size: 18px;
-    }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold);
+        }
 
-    body {
-        background: linear-gradient(to right, #f2f2f2, #ffffff);
-        panding: 20px;
-        font-family: Arial, sans-serif;
-        margin: 0;
-    }
-</style>  {
-    background-color: blue;
-    color: white;
-    font-size: 20px;
-    padding: 10px 20px;
-    border: none;
-    transition: 0.3s;
-} 
+        .card h3 {
+            color: var(--gold);
+        }
 
-     hover {
-    background-color: darkblue;
-      
+        .card p, .card li {
+            color: #ddd;
+        }
+
+        .card li {
+            margin-bottom: 10px;
+        }
+
+        .contact-box {
+            text-align: center;
+            background: var(--charcoal);
+            border: 1px solid var(--gold);
+            border-radius: 15px;
+            padding: 35px;
+        }
+
+        .contact-box a {
+            color: var(--gold);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #080808;
+            border-top: 1px solid var(--gold);
+            color: #bbb;
+        }
+
+        @media (max-width: 750px) {
+            nav {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 65px 20px;
+            }
+
+            .hero-logo {
+                width: 100%;
+                max-width: 350px;
+            }
+
+            .features {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
-
 </head>
+
 <body>
 
- <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
-</nav>
+<header>
+    <nav>
+        <div class="brand">
+            <div class="brand-mark">DA</div>
+            <div>
+                <div class="brand-name">DOMAIN OF ALMIGHTY</div>
+                <div class="brand-tagline">BUILDING DIGITAL EXCELLENCE</div>
+            </div>
+        </div>
 
-<section id="home" class="hero">
-    <h2>Build Your Online Presence</h2>
-    <p>Domain of Almighty creates simple and useful websites for people and small businesses.</p>
-    <a href="#services">Explore Our Services</a>
-</section>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact" class="nav-button">Get Started</a>
+        </div>
+    </nav>
+</header>
 
-    <h1>Almighty Domain</h1>
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>DOMAIN OF <span class="gold-text">ALMIGHTY</span></h1>
 
-    <p>I am learning how to create website.</p>
+            <div class="hero-label">BUILDING DIGITAL EXCELLENCE</div>
 
- <div class="about-box" id="about">
+            <p>
+                Premium web solutions. Creative designs.
+                A stronger online presence.
+            </p>
 
-    <h2>What we do.<h2>
+            <a href="#contact" class="button primary">Get Started →</a>
+            <a href="#about" class="button">Learn More</a>
+        </div>
 
-    <p>Domain of Almighty creates simple and useful websites for people and small businesses.</p>
-    <p>We are building websites that help businesses get online and show their services to customers.</p>
+        <div class="hero-logo">
+            <strong>DA</strong>
+            <span>DOMAIN OF ALMIGHTY</span>
+        </div>
+    </section>
 
-<div> 
+    <section class="features">
+        <div>◆ Premium Quality</div>
+        <div>⚡ Creative Design</div>
+        <div>◇ Reliable Service</div>
+        <div>✦ Customer Support</div>
+    </section>
 
- <div class="learn-box" id="services">
-    <h2>Our Services</h2>
-    <ul>
-    <li>Business website creation</li>
-    <li>Personal website creation</li>
-    <li>Simple website design</li>
-    <li>Website updates and improvements</li>
-  </ul>
-</div>
+    <section class="section" id="about">
+        <h2>About Us</h2>
+        <p class="section-intro">
+            Domain of Almighty creates simple and useful websites
+            for people and small businesses.
+        </p>
 
-</div>
+        <div class="cards">
+            <div class="card">
+                <h3>What We Do</h3>
+                <p>
+                    We build websites that help businesses get online
+                    and show their services to customers.
+                </p>
+            </div>
 
-  <div class="container">
+            <div class="card">
+                <h3>Why Choose Us?</h3>
+                <p>
+                    We focus on simple websites that are easy to use,
+                    professional, and attractive.
+                </p>
+            </div>
+        </div>
+    </section>
 
-    <img src="https://picsum.photos/300/200" alt="A random image" width="200">
+    <section class="section" id="services">
+        <h2>Our Services</h2>
+        <p class="section-intro">
+            Digital solutions designed to help your online presence grow.
+        </p>
 
-    <h3>Things I Want to Learn</h3>
+        <div class="cards">
+            <div class="card">
+                <h3>Website Creation</h3>
+                <ul>
+                    <li>Business website creation</li>
+                    <li>Personal website creation</li>
+                    <li>Simple website design</li>
+                    <li>Website updates and improvements</li>
+                </ul>
+            </div>
 
-<div class="goal-box">
-    <h2>Why Choose Us?</h2>
-    <p>We focus on simple websites that are easy to use and understand.</p>
-    <p>Our goal is to help people and small businesses build an online presence.</p>
-</div>
+            <div class="card">
+                <h3>Our Goal</h3>
+                <p>
+                    To help people and small businesses build
+                    a professional online presence.
+                </p>
+            </div>
+        </div>
+    </section>
 
-</div>
+    <section class="section">
+        <h2>Our Work</h2>
+        <div class="card">
+            <h3>Sample Business Website</h3>
+            <p>
+                A website concept designed for a small business
+                to introduce its services and help customers
+                find useful information.
+            </p>
+        </div>
+    </section>
 
-<div class="favorite-box">
-    <h2>Our Work</h2>
-    <h3>Sample Business Website</h3>
-<p>A simple website concept designed for a small business to introduce its services and help customers find information online.</p>
-</div>
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
 
-<div class="contact-box" id="contact">
-    <h2>Contact Us</h2>
-    <p>Interested in having a website for your business or personal project?</p>
-    <p>You can contact Almighty Domain to discuss your website needs.</p>
-   <p>
-    Email us:
-    <a href="mailto:your-email@example.com">your-email@example.com</a>
-   </p>
+        <div class="contact-box">
+            <p>
+                Interested in having a website for your business
+                or personal project?
+            </p>
 
-<p>
-    Phone: <a href="tel:+251XXXXXXXXX">+251 XX XXX XXXX</a>
-</p>
+            <p>
+                Email:
+                <a href="mailto:your-email@example.com">
+                    your-email@example.com
+                </a>
+            </p>
 
-</div>
+            <p>
+                Phone:
+                <a href="tel:+251XXXXXXXXX">
+                    +251 XX XXX XXXX
+                </a>
+            </p>
+        </div>
+    </section>
+</main>
 
-</div>
-
-</div>
-
-<ul>
-    <li>Web design</li>
-    <li>Programming</li>
-    <li>How to build a business</li>
-    <li>How to make money online</li>
-    <li>SOS</li>
-</ul>
-
-    <a href="https://www.google.com">Visit Google</a>
-    <button onclick="changeText()">Click Me</button>
-
-<script>
-    let name = "Chris";
-  
-    function changeText() {
-       document.getElementById("message").textContent = "Hello " + name + "!";
-    }s
-</script>
+<footer>
+    © 2026 Domain of Almighty. All rights reserved.
+</footer>
 
 </body>
 </html>
-
